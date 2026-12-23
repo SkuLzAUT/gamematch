@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gamematch.eu/sitemap.xml

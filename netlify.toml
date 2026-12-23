@@ -1,8 +1,18 @@
+[build]
+  publish = "public"
+
 [functions]
   directory = "serverless/"
-  
-[functions."call-gemini"]
-  timeout = 30 # Gibt der Gemini-Funktion 30 Sekunden Zeit
 
-[functions."call-igdb"]
-  timeout = 25 # Gibt der IGDB-Funktion 25 Sekunden Zeit
+# Alte Adresse der Gruppensuche, geteilte Links behalten ihre Profile
+[[redirects]]
+  from = "/gruppe/*"
+  to = "/"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; img-src 'self' https://images.igdb.com https://*.steamstatic.com; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
