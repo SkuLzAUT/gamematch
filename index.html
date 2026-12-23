@@ -311,6 +311,7 @@ main {
                 <button id="login-btn" data-i18n="nav_login" class="font-semibold text-gray-300 hover:text-white transition-colors"></button>
                 <button id="register-btn" data-i18n="nav_register" class="bg-cyan-600 text-white font-semibold px-4 py-1.5 rounded-lg hover:bg-cyan-500 transition-colors"></button>
                 <a href="#admin" id="admin-link" data-i18n="nav_admin" class="hidden font-semibold text-yellow-400 hover:text-yellow-300 transition-colors nav-trigger"></a>
+                <a href="/gruppe/" data-i18n="nav_group" class="font-semibold text-gray-300 hover:text-white transition-colors">Gruppensuche</a>
                 <a href="#news" data-i18n="nav_news" class="font-semibold text-gray-300 hover:text-white transition-colors nav-trigger"></a>
                 <a href="#search-users" id="search-users-link" data-i18n="nav_community" class="hidden font-semibold text-gray-300 hover:text-white transition-colors nav-trigger"></a>
                 <a href="#partners" data-i18n="nav_partners" class="font-semibold text-gray-300 hover:text-white transition-colors nav-trigger">Partner</a>
@@ -353,6 +354,7 @@ main {
         <button id="mobile-register-btn" data-i18n="nav_register" class="block text-2xl text-cyan-400 font-semibold"></button>
         <hr class="border-gray-700 w-1/2 mx-auto" id="mobile-menu-divider">
         <a href="#matchmaker" data-i18n="nav_find_game" class="block text-2xl text-gray-300 hover:text-cyan-400 nav-trigger"></a>
+        <a href="/gruppe/" data-i18n="nav_group" class="block text-2xl text-gray-300 hover:text-cyan-400">Gruppensuche</a>
         <a href="#news" data-i18n="nav_news" class="block text-2xl text-gray-300 hover:text-cyan-400 nav-trigger"></a>
         <a href="#search-users" id="mobile-search-users-link" data-i18n="nav_community" class="block text-2xl text-gray-300 hover:text-cyan-400 nav-trigger"></a>
         <a href="#partners" data-i18n="nav_partners" class="block text-2xl text-gray-300 hover:text-cyan-400 nav-trigger">Partner</a>
@@ -375,6 +377,7 @@ main {
             <p data-i18n="hero_new_subtitle" class="mt-4 text-lg md:text-xl text-gray-300 max-w-2xl mx-auto">Unsere KI analysiert deine Stimmung, verfügbare Zeit und Vorlieben, um dir das perfekte Spiel von Steam zu empfehlen.</p>
             <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href="#matchmaker" data-i18n="hero_new_cta_main" class="nav-trigger bg-cyan-500 text-gray-900 font-bold px-8 py-3 rounded-lg hover:bg-cyan-400 transition-transform transform hover:scale-105 w-full sm:w-auto">KI-Beratung starten</a>
+                <a href="/gruppe/" data-i18n="hero_group_cta" class="bg-white text-gray-900 font-bold px-8 py-3 rounded-lg hover:bg-gray-200 transition-transform transform hover:scale-105 w-full sm:w-auto">Spiel für eure Gruppe finden</a>
                 <a href="#why-gamematch" data-i18n="hero_new_cta_secondary" class="nav-trigger bg-gray-700/50 text-white font-semibold px-8 py-3 rounded-lg hover:bg-gray-600 transition-transform w-full sm:w-auto">Mehr erfahren</a>
             </div>
         </div>
@@ -820,7 +823,7 @@ main {
             <h2 class="text-2xl font-bold text-cyan-400 border-b border-gray-700 pb-2 mb-4">Präambel</h2>
             <p class="mb-4">Mit der folgenden Datenschutzerklärung möchten wir Sie darüber aufklären, welche Arten Ihrer personenbezogenen Daten (nachfolgend auch kurz als "Daten" bezeichnet) wir zu welchen Zwecken und in welchem Umfang verarbeiten. Die Datenschutzerklärung gilt für alle von uns durchgeführten Verarbeitungen personenbezogener Daten, sowohl im Rahmen der Erbringung unserer Leistungen als auch insbesondere auf unseren Webseiten, in mobilen Applikationen sowie innerhalb externer Onlinepräsenzen, wie z. B. unserer Social-Media-Profile (nachfolgend zusammenfassend bezeichnet als "Onlineangebot").</p>
             <p class="mb-4">Die verwendeten Begriffe sind nicht geschlechtsspezifisch.</p>
-            <p class="text-sm text-gray-500 italic">Stand: 16. Juli 2025</p>
+            <p class="text-sm text-gray-500 italic">Stand: 23. Dezember 2026</p>
         </article>
 
         <article class="mb-12" id="m3">
@@ -1106,6 +1109,13 @@ main {
         <li><strong>Datenschutzerklärung (RAWG.io):</strong> Eine spezifische Datenschutzerklärung ist nicht leicht auffindbar, die Nutzung unterliegt den allgemeinen Geschäftsbedingungen der Plattform.</li>
         <li><strong>Dienstanbieter (IGDB):</strong> Twitch Interactive, Inc., 350 Bush Street, Suite 200, San Francisco, CA 94104, USA.</li>
          <li><strong>Datenschutzerklärung (IGDB/Twitch):</strong> <a href="https://www.twitch.tv/p/legal/privacy-notice/" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">https://www.twitch.tv/p/legal/privacy-notice/</a></li>
+    </ul>
+
+    <h3 class="text-lg font-semibold text-white mt-6 mb-2">Steam (Gruppensuche):</h3>
+    <p class="mb-4">In der Gruppensuche können Sie Steam-Profile eintragen. Unser Server ruft damit bei Steam die öffentlich sichtbaren Angaben dieser Profile ab: Steam-ID, Profilname, Profilbild, Spiele und Spielzeiten. Wir verwenden sie nur, um gemeinsame Spiele anzuzeigen, und speichern sie nicht. Tragen Sie bitte nur Profile von Personen ein, die damit einverstanden sind. Wenn Sie ein Ergebnis kopieren, enthält der Link die eingetragenen Profile. Profilbilder werden direkt von Steam und Spielcover direkt von IGDB geladen, dabei erhalten diese Anbieter Ihre IP-Adresse. Rechtsgrundlage ist unser berechtigtes Interesse an der Bereitstellung dieser Funktion (Art. 6 Abs. 1 lit. f DSGVO).</p>
+    <ul class="list-disc list-inside ml-4 space-y-2">
+        <li><strong>Dienstanbieter:</strong> Valve Corporation, Bellevue, Washington, USA.</li>
+        <li><strong>Datenschutzerklärung:</strong> <a href="https://store.steampowered.com/privacy_agreement/" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">https://store.steampowered.com/privacy_agreement/</a></li>
     </ul>
 </article>
 
@@ -1864,6 +1874,8 @@ const translations = {
   de: {
     translation: {
       "nav_find_game": "Finde dein Spiel",
+      "nav_group": "Gruppensuche",
+      "hero_group_cta": "Spiel für eure Gruppe finden",
       "nav_login": "Login",
       "nav_register": "Registrieren",
       "nav_news": "News",
@@ -2090,6 +2102,8 @@ const translations = {
   en: {
     translation: {
       "nav_find_game": "Find your Game",
+      "nav_group": "Group finder",
+      "hero_group_cta": "Find a game for your group",
       "nav_login": "Login",
       "nav_register": "Register",
       "nav_news": "News",
