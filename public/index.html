@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was spielen wir heute Abend? | GameMatch</title>
+<meta name="description" content="Vergleicht eure Steam-Bibliotheken: GameMatch zeigt, welche Mehrspieler-Spiele eure Gruppe gemeinsam hat und welche zur Gruppengröße passen.">
+<link rel="canonical" href="https://gamematch.eu/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Was spielen wir heute Abend?">
+<meta property="og:description" content="Vergleicht eure Steam-Bibliotheken: GameMatch zeigt, welche Mehrspieler-Spiele eure Gruppe gemeinsam hat und welche zur Gruppengröße passen.">
+<meta property="og:url" content="https://gamematch.eu/">
+<meta property="og:locale" content="de_DE">
+<meta name="theme-color" content="#0e1318">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><div><a class="logo" href="/">GameMatch</a><a href="https://discord.gg/CTUERAwgNE" target="_blank" rel="noopener">Discord</a></div></header>
+<main>
+<h1>Was spielen wir heute Abend?</h1>
+<p class="lead">Vergleicht eure Steam-Bibliotheken und findet ein Spiel, das zur Gruppe passt.</p>
+<div class="layout">
+  <form id="form">
+    <h2>Gruppe</h2>
+    <div id="slots"></div>
+    <button type="button" class="plain" id="add">Person hinzufügen</button>
+    <button class="go" id="go">Bibliotheken vergleichen</button>
+    <p class="error" id="error" role="alert" hidden></p>
+    <p class="hint">Profil und Spieldetails müssen bei Steam öffentlich sein. <a href="#hilfe">So geht’s</a></p>
+  </form>
+  <section aria-labelledby="who">
+    <div class="bar">
+      <p id="who"></p>
+      <label>Stimmung <select id="mood"></select></label>
+      <label>Dauer <select id="time"></select></label>
+    </div>
+    <div id="pick" aria-live="polite"></div>
+    <div id="more"><h2 id="count"></h2><ul id="list"></ul><button type="button" class="btn" id="all" hidden>Mehr anzeigen</button></div>
+    <div id="ideas"><h2>Könnte euch auch gefallen</h2><p>Noch in keiner eurer Bibliotheken, aber ähnlich zu dem, was ihr spielt.</p><ul id="ideaList"></ul></div>
+  </section>
+</div>
+<section class="help" id="hilfe">
+  <h2>Häufige Fragen</h2>
+  <div><h3>Wie mache ich meine Spiele sichtbar?</h3><p>Öffne in Steam dein Profil, dann „Profil bearbeiten“ und „Datenschutzeinstellungen“. Stell „Mein Profil“ und „Spieldetails“ auf öffentlich. Nach dem Vergleich kannst du das wieder zurückstellen.</p></div>
+  <div><h3>Was trage ich ein?</h3><p>Den Link zu deinem Steam-Profil. Der Name am Ende des Links reicht auch. Der Anzeigename funktioniert nicht, weil ihn mehrere Leute haben können.</p></div>
+  <div><h3>Welche Spiele werden verglichen?</h3><p>Alle Mehrspieler-Spiele, die ihr gemeinsam habt oder die höchstens einer Person fehlen. Spiele, die für eure Gruppe zu klein sind, fallen weg.</p></div>
+  <div><h3>Was wird gespeichert?</h3><p>Nichts. Die Profile werden für den Vergleich abgefragt und danach verworfen. Ein Konto brauchst du nicht.</p></div>
+</section>
+</main>
+<footer><div><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="https://forms.gle/zV75jDvUzJb4aNB3A" target="_blank" rel="noopener">Feedback</a><span>Spieldaten von IGDB. Nicht mit Valve oder Steam verbunden.</span></div></footer>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
