@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was spielen wir heute Abend? | GameMatch</title>
+<meta name="description" content="Steam-Profile eintragen und filtern: GameMatch zeigt, welche Mehrspieler-Spiele eure Gruppe gemeinsam hat und welche zur Gruppengröße passen.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div><a class="logo" href="/">GameMatch</a><span>Gruppensuche</span></div></header>
+<main>
+<h1>Was spielen wir heute Abend?</h1>
+<p class="lead">Vergleicht eure Steam-Bibliotheken und findet ein Spiel, das zur Gruppe passt.</p>
+<div class="layout">
+  <form id="form">
+    <h2>Gruppe</h2>
+    <div id="slots"></div>
+    <button type="button" class="plain" id="add">Person hinzufügen</button>
+    <button class="go" id="go">Bibliotheken vergleichen</button>
+    <p class="error" id="error" role="alert" hidden></p>
+    <p class="hint">Profil und Spieldetails müssen bei Steam öffentlich sein. GameMatch speichert sie nicht.</p>
+  </form>
+  <section aria-labelledby="who">
+    <div class="bar">
+      <p id="who"></p>
+      <label>Stimmung <select id="mood"></select></label>
+      <label>Dauer <select id="time"></select></label>
+    </div>
+    <div id="pick" aria-live="polite"></div>
+    <div id="more"><h2 id="count"></h2><ul id="list"></ul><button type="button" class="btn" id="all" hidden>Mehr anzeigen</button></div>
+    <div id="ideas"><h2>Könnte euch auch gefallen</h2><p>Noch in keiner eurer Bibliotheken, aber ähnlich zu dem, was ihr spielt.</p><ul id="ideaList"></ul></div>
+  </section>
+</div>
+</main>
+<footer><div><a href="/#impressum">Impressum</a><a href="/#datenschutz">Datenschutz</a><span>Spieldaten von IGDB. Nicht mit Valve oder Steam verbunden.</span></div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
